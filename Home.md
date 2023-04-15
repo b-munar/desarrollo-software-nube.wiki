@@ -1,0 +1,28 @@
+Welcome to the desarrollo-software-nube wiki!
+
+
+<h2>Sobre el equipo</h2>
+
+
+Nombre | Horario de reuniones
+-- | --
+Equipo | Lunes: 6 a 7 pm
+Equipo | Jueves: 6 a 10 pm
+
+<h2>Conformación</h2>
+
+
+Apellidos | Nombres | Correo @uniandes | Usuario de GitHub
+-- | -- | -- | --
+Sánchez | Andrés | a.sanchez2001@uniandes.edu.co | adrestes7
+Caicedo | Romy | r.caicedom@uniandes.edu.co | rcaicedom
+Torres | Carlos | ca.torrese@uniandes.edu.co | catorrese
+Munar | Brahian | b.munar@uniandes.edu.co | b-munar
+
+
+<h2>Documentación</h2>
+
+* [Documento de Arquitectura]()
+* [Collection de postman y documentación]()
+* [Documento Escenarios y Pruebas de estrés]()
+* [Video Sustentación]()
