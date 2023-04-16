@@ -1,1 +1,1 @@
-También puede encontrar la colección en el repositorio en el siguiente link [Postman Collection](https://github.com/b-munar/desarrollo-software-nube/tree/master/Postman). 
+También puede encontrar la colección en el repositorio en el siguiente link [Postman Collection](https://github.com/b-munar/desarrollo-software-nube/tree/master/Postman).
