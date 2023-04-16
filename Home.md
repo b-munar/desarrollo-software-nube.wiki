@@ -23,7 +23,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 <h2>Documentación</h2>
 
 * [Documento de Arquitectura](Documento-de-Arquitectura)
-* [Collection de postman y documentación]()
+* [Collection de postman y documentación](Coleccion-de-postman)
 * [Documento de plan de pruebas](Documento-de-Plan-de-Pruebas)
 * [Documento Escenarios y Pruebas de estrés](Documento-de-Escenario-y-Pruebas)
 * [Video Sustentación]()
