@@ -26,4 +26,4 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 * [Collection de postman y documentación](Coleccion-de-postman)
 * [Documento de plan de pruebas](Documento-de-Plan-de-Pruebas)
 * [Documento Escenarios y Pruebas de estrés](Documento-de-Escenario-y-Pruebas)
-* [Video Sustentación]()
+* [Video Sustentación](Video-Sustentacion)
