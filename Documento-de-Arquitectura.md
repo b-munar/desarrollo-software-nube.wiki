@@ -1,1 +1,1 @@
-#Archivo doc de arq 
+[Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones.pdf](https://github.com/b-munar/desarrollo-software-nube/files/11244728/Proyecto.1.entrega.1.-.Arquitectura.conclusiones.y.consideraciones.pdf)
