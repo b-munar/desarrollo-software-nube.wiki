@@ -29,6 +29,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 * [Video Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/ETXFz4XR3qpLqhpwxGrV-WYBNmk_Hc-LkjFz3LpcyYZbAw?e=J5zP0s)
 
 <h2>Documentación Entrega 2</h2>
+
 * [Documento de Arquitectura]()
 * [Documento de plan de pruebas]()
 * [Documento Escenarios y Pruebas de estrés]()
