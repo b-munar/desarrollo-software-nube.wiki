@@ -32,5 +32,5 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 
 * [Documento de Arquitectura](Documento-de-Arquitectura-2)
 * [Documento de plan de pruebas]()
-* [Documento Escenarios y Pruebas de estrés]()
+* [Documento Escenarios y Pruebas de estrés](Documento-de-Escenario-y-Pruebas-2)
 * [Video Sustentación]()
