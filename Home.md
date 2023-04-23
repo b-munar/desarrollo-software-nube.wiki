@@ -30,7 +30,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 
 <h2>Documentación Entrega 2</h2>
 
-* [Documento de Arquitectura]()
+* [Documento de Arquitectura](Documento-de-Arquitectura-2)
 * [Documento de plan de pruebas]()
 * [Documento Escenarios y Pruebas de estrés]()
 * [Video Sustentación]()
