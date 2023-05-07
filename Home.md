@@ -40,7 +40,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 
 <h2>Documentación Entrega 3</h2>
 
-* [Documento de Arquitectura]()
+* [Documento de Arquitectura](Documento-de-Arquitectura-3)
 * [Collection de postman y documentación](Coleccion-de-postman)
 * [Documento de plan de pruebas]()
 * [Documento Escenarios y Pruebas de estrés]()
