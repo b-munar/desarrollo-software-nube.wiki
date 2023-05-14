@@ -40,10 +40,10 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 
 <h2>Documentación Entrega 3</h2>
 
-* [Documento de Arquitectura](Documento-de-Arquitectura-3)
+* [Documento de Arquitectura](Documento-de-Arquitectura-4)
 * [Collection de postman y documentación](Coleccion-de-postman)
-* [Documento de plan de pruebas](Plan-de-pruebas-3)
-* [Documento Escenarios y Pruebas de estrés](Documento-de-Escenario-y-Pruebas-3)
+* [Documento de plan de pruebas]()
+* [Documento Escenarios y Pruebas de estrés]()
 * [Link repositorio worker](https://github.com/b-munar/cloud-worker)
 * [Link repositorio cloud-db](https://github.com/b-munar/cloud-db)
-* [Video Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/EZUk95ek2ClLoZM6V4Hy-XMBTJt8d-eyAcdhI05ae-IT5Q?e=zfxIuq)
+* [Video Sustentación]()
