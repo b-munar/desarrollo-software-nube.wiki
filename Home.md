@@ -63,7 +63,7 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 
 * [Documento de Arquitectura](Documento-de-Arquitectura-5)
 * [Collection de postman y documentación](Coleccion-de-postman)
-* [Documento de plan de pruebas]()
+* [Documento de plan de pruebas](Plan-de-pruebas-5)
 * [Documento Escenarios y Pruebas de estrés]()
 * [Link repositorio worker](https://github.com/b-munar/cloud-worker)
 * [Link repositorio cloud-db](https://github.com/b-munar/cloud-db)
