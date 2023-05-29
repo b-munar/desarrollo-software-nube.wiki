@@ -67,4 +67,4 @@ Munar | Brahian | b.munar@uniandes.edu.co | b-munar
 * [Documento Escenarios y Pruebas de estrés](Documento-de-Escenario-y-Pruebas-5)
 * [Link repositorio worker](https://github.com/b-munar/cloud-worker)
 * [Link repositorio cloud-db](https://github.com/b-munar/cloud-db)
-* [Video Sustentación]()
+* [Video Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_torrese_uniandes_edu_co/EXK-y8VDVRlPpEXLjQd5o8YBJ32wynMoy8pptismQKi-AA?e=hCsZzY&xsdata=MDV8MDF8fDU0NmIwMTlkMTc3OTQ4ODA2M2VmMDhkYjVmZTNiNjI5fGZhYmQwNDdjZmY0ODQ5MmE4YmJiOGY5OGI5ZmI5Y2NhfDB8MHw2MzgyMDkyMDM4MjE0Mzc5MzV8VW5rbm93bnxWR1ZoYlhOVFpXTjFjbWwwZVZObGNuWnBZMlY4ZXlKV0lqb2lNQzR3TGpBd01EQWlMQ0pRSWpvaVYybHVNeklpTENKQlRpSTZJazkwYUdWeUlpd2lWMVFpT2pFeGZRPT18MXxMMk5vWVhSekx6RTVPbTFsWlhScGJtZGZUbFJTYVZsWFZUVlBSMUYwVFhwTmVrNTVNREJaZWxGNVRGUm5lbGw2V1hSWmVsWnNUbTFOTWs5VVdUSlpWMXBvUUhSb2NtVmhaQzUyTWk5dFpYTnpZV2RsY3k4eE5qZzFNekl6TlRneE16TTF8OWJlYWEyZTcxMGVhNGM0ZjYzZWYwOGRiNWZlM2I2Mjl8YjZjZWIxZWYyNzgzNDFlZjlhYTc5NWIxNjMyNzIyNDU%3D&sdata=U3JySzhUZTF0WDdLTVlGcWFjQmMybHAwYWxOcWlEdzhGMHFjNHUvSGtsST0%3D)
