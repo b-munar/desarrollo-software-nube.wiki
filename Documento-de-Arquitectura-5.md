@@ -1,5 +1,6 @@
 ### Documento de Arquitectura
-[Arquitectura, conclusiones y consideraciones- Cloudrun.pdf](https://github.com/b-munar/desarrollo-software-nube/files/11587011/Arquitectura.conclusiones.y.consideraciones-.Cloudrun.pdf)
+
+[Arquitectura, conclusiones y consideraciones- CloudRun.pdf](https://github.com/b-munar/desarrollo-software-nube/files/11587015/Arquitectura.conclusiones.y.consideraciones-.CloudRun.pdf)
 
 ### Diagrama de componentes
 ![Nube(1)](https://github.com/b-munar/desarrollo-software-nube/assets/111368259/7bb9ea00-dcaf-4f14-8746-1183546a496a)
